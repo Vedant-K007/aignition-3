@@ -1,0 +1,16 @@
+venv/
+node_modules/
+.next/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+features.parquet
+forecasts.db
+*.db
+*.sqlite
+temp_append.txt
+.env
+.env.local
+output/predictions.csv
+data/test.csv
